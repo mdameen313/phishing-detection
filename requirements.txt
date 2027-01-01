@@ -11,3 +11,4 @@ requests
 python-whois
 pyopenssl
 groq
+dot-env
