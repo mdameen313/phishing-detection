@@ -6,7 +6,7 @@ scikit-learn==1.9.0
 joblib
 tldextract
 gunicorn
-google-generativeai
+google-genai
 requests
 python-whois
 pyopenssl
